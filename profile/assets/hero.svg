@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-labelledby="t d">
+  <title id="t">ISEGTEC — A inteligência que nunca desliga.</title>
+  <desc id="d">NexiChat, NexiAgent e NexiSecurity. Feito no Porto, alojado na União Europeia.</desc>
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(905 175) scale(470 330)">
+      <stop offset="0" stop-color="#2350FF" stop-opacity="0.62"/>
+      <stop offset="0.45" stop-color="#1D3FCC" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#141413" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0E0E0D"/>
+      <stop offset="0.55" stop-color="#0E0E0D" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0E0E0D" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="440" rx="22"/></clipPath>
+    <style>
+      .sans { font-family: Inter, "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .glow { transform-box: fill-box; transform-origin: center; animation: respira 8s ease-in-out infinite; }
+      .anel { transform-box: fill-box; transform-origin: center; animation: onda 9s ease-out infinite; opacity: 0; }
+      .anel.b { animation-delay: 3s; }
+      .anel.c { animation-delay: 6s; }
+      .pulso { transform-box: fill-box; transform-origin: center; animation: pulso 2.4s ease-out infinite; }
+      @keyframes respira { 0%, 100% { opacity: .78; transform: scale(1); } 50% { opacity: 1; transform: scale(1.07); } }
+      @keyframes onda { 0% { opacity: .0; transform: scale(.55); } 15% { opacity: .35; } 100% { opacity: 0; transform: scale(1.5); } }
+      @keyframes pulso { 0% { opacity: .75; transform: scale(1); } 100% { opacity: 0; transform: scale(3.2); } }
+      @media (prefers-reduced-motion: reduce) { .glow, .anel, .pulso { animation: none; } .anel { opacity: .12; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="440" fill="#141413"/>
+    <ellipse class="glow" cx="905" cy="175" rx="470" ry="330" fill="url(#glow)"/>
+    <g fill="none" stroke="#AFC0FF" stroke-width="1.2">
+      <ellipse class="anel" cx="905" cy="175" rx="260" ry="180"/>
+      <ellipse class="anel b" cx="905" cy="175" rx="260" ry="180"/>
+      <ellipse class="anel c" cx="905" cy="175" rx="260" ry="180"/>
+    </g>
+    <rect width="1200" height="440" fill="url(#fade)"/>
+
+    <!-- Logótipo ISEGTEC (wordmark oficial do site) -->
+    <g transform="translate(72 66) scale(0.62)" fill="none" stroke="#FAF9F5" stroke-width="3.2" stroke-linecap="butt">
+      <path d="M2 4V44"/>
+      <path d="M53 11C51 6 46 4 39 4C31 4 25 7 25 13.5C25 20 31 22 39 24C47 26 54 28 54 34.5C54 41 47 44 39 44C31 44 26 41 24 37"/>
+      <path d="M76 5.6H100"/><path d="M76 24H96"/><path d="M76 42.4H100"/>
+      <path d="M155 11A18.4 18.4 0 1 0 160.4 24H144"/>
+      <path d="M182 5.6H212M197 5.6V44"/>
+      <path d="M234 5.6H258"/><path d="M234 24H254"/><path d="M234 42.4H258"/>
+      <path d="M311.4 11A18.4 18.4 0 1 0 311.4 37"/>
+    </g>
+
+    <!-- Estado: sempre ligada -->
+    <g transform="translate(948 62)">
+      <rect width="180" height="38" rx="19" fill="#FAF9F5" fill-opacity="0.06" stroke="#FAF9F5" stroke-opacity="0.16"/>
+      <circle class="pulso" cx="24" cy="19" r="5" fill="#AFC0FF"/>
+      <circle cx="24" cy="19" r="5" fill="#AFC0FF"/>
+      <text class="sans" x="40" y="24.5" font-size="15" font-weight="500" fill="#D1CFC5" letter-spacing="0.2">Sempre ligada</text>
+    </g>
+
+    <text class="sans" x="70" y="246" font-size="66" font-weight="600" fill="#FAF9F5" letter-spacing="-2">A inteligência que</text>
+    <text class="sans" x="70" y="322" font-size="66" font-weight="600" fill="#FAF9F5" letter-spacing="-2">nunca desliga.</text>
+    <text class="sans" x="72" y="378" font-size="22" font-weight="400" fill="#B0AEA5" letter-spacing="0">NexiChat · NexiAgent · NexiSecurity — feito no Porto</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="439" rx="21.5" fill="none" stroke="#FAF9F5" stroke-opacity="0.08"/>
+</svg>
