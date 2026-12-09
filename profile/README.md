@@ -2,7 +2,8 @@
 
 <p align="center">
   <br>
-  <b>IA para atendimento e cibersegurança, com as pessoas no controlo,<br>e soluções à medida para empresas.</b>
+  A <b>ISEGTEC</b> é uma empresa tecnológica do Porto que desenvolve e opera o <b>NexiChat</b>, o <b>NexiAgent</b> e o <b>NexiSecurity</b>:<br>
+  <b>IA para atendimento e cibersegurança, com as pessoas no controlo, e soluções à medida para empresas.</b>
   <br>
   <sub>Desenvolvida em Portugal&nbsp;&nbsp;·&nbsp;&nbsp;Alojada na União Europeia&nbsp;&nbsp;·&nbsp;&nbsp;Em português de Portugal</sub>
 </p>
@@ -123,5 +124,5 @@ Os projetos públicos da ISEGTEC vão aparecer aqui. Por agora, ainda nenhum.
   </picture>
   <br>
   <sub><b>ISEGTEC, LDA</b> · Porto, Portugal<br>
-  <a href="https://isegtec.nexiagent.com">isegtec.nexiagent.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://nexichat.ai">nexichat.ai</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://nexiagent.com">nexiagent.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:contacto@isegtec.pt">contacto@isegtec.pt</a></sub>
+  <a href="https://isegtec.nexiagent.com">isegtec.nexiagent.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://nexichat.ai">nexichat.ai</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://nexiagent.com">nexiagent.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://isegtec.nexiagent.com/contacto">Contacto</a></sub>
 </p>
